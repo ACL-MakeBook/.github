@@ -2,7 +2,9 @@
 
 **Good ideas. Real things. Made together.**
 
-MakeBook runs preorders for physical products. A brand sets a price, a minimum quantity, how long the presale runs and a latest shipping date. Buyers pay in USDC on Injective, and each payment waits in that presale's smart contract.
+MakeBook ([makebook.xyz](https://makebook.xyz)) runs preorders for physical products, paid in USDC into escrow on Injective. It is not a book-writing or self-publishing tool.
+
+A brand sets a price, a minimum quantity, how long the presale runs and a latest shipping date. Each payment waits in that presale's smart contract.
 
 | If… | What can be claimed |
 |---|---|
