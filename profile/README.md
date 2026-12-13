@@ -1,6 +1,6 @@
 # MakeBook
 
-MakeBook ([makebook.xyz](https://makebook.xyz)) is a fulfilment settlement layer. Money is locked for a promise, released when it is kept and returned when it is not. It is not the AI ebook tool of a similar name.
+MakeBook ([makebook.xyz](https://makebook.xyz)) is a fulfilment settlement layer for international trade. The buyer's money is locked against a rule both sides agree in advance, then released to the seller or refunded once delivery is checked. Platforms and AI agents connect through an API. Team: Alan Yang (founder, CEO), Caesar Xie (CTO), Lele Li (COO).
 
 Before money moves, buyer and seller agree a rule: the amount, what counts as delivered, the deadline, the objection window and who reviews a dispute. MakeBook checks evidence from the sources the rule names and signs one decision: release, refund, or hold while a dispute is open.
 
