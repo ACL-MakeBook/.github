@@ -1,15 +1,15 @@
 # MakeBook
 
-MakeBook ([makebook.xyz](https://makebook.xyz)) is a fulfilment settlement layer for international trade. The buyer's money is locked against a rule both sides agree in advance, then released to the seller or refunded once delivery is checked. Platforms and AI agents connect through an API. Founded in July 2026. Team: Alan Yang (founder, CEO), Caesar Xie (CTO), Lele Li (COO).
+MakeBook ([makebook.xyz](https://makebook.xyz)) is the fulfilment credit layer for global commerce. Buyer and seller agree what counts as done, the party they named provides the result, and MakeBook checks it against the rule and signs the decision. Whoever holds the payment decides whether to release it.
 
-Before money moves, buyer and seller agree a rule: the amount, what counts as delivered, the deadline, the objection window and who reviews a dispute. MakeBook checks evidence from the sources the rule names and signs one decision: release, refund, or hold while a dispute is open.
+MakeBook never holds money, inspects goods, gives guarantees or lends. Founded in July 2026. Team: Alan Yang (founder, CEO), Caesar Xie (CTO), Lele Li (COO), Kevin Bao (strategic partnerships).
 
-- How verification works: [makebook.xyz/how-we-check](https://makebook.xyz/how-we-check/)
+- How we check: [makebook.xyz/how-we-check](https://makebook.xyz/how-we-check/)
 - Docs and API: [makebook.xyz/docs](https://makebook.xyz/docs/) · OpenAPI: https://api.makebook.xyz/openapi.json
 - For AI agents: MCP server at `https://api.makebook.xyz/mcp` ([setup](https://makebook.xyz/agents/))
 - Public key for signed decisions: https://api.makebook.xyz/.well-known/jwks.json
 
-**Status:** Injective EVM testnet, test assets. Mainnet is not live.
+**Status:** Service orders, AI agents and signed decisions run on Injective EVM testnet with test assets. Purchase orders with pre-shipment inspection are coming soon. Mainnet is not live.
 
 First prize, Injective Blockchain × AI Innovation Track, AdventureX 2026.
 
